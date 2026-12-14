@@ -1,7 +1,7 @@
-# Collow Creator for Moodle: issue tracker
+# Collow Creator: issue tracker
 
-This is the public issue tracker for **Collow Creator** (`local_collowcreator`), the Moodle plugin that
-connects a Moodle site to the Collow Creator service. The plugin's code is not in this repository.
+This is the public issue tracker for **Collow Creator** (`local_collowcreator`), a plugin that connects a
+Moodle site to the Collow Creator service. The plugin's code is not in this repository.
 
 ## Report a problem
 
@@ -24,3 +24,7 @@ Don't open a public issue. Report them privately, as described in [SECURITY.md](
 For help with installing the plugin, connecting a site, connection keys and exports, e-mail
 support@collow.ai. We answer in English or Dutch within two working days. General Moodle questions are not
 covered.
+
+---
+
+Moodle™ is a trademark of Moodle Pty Ltd or its associated entities.

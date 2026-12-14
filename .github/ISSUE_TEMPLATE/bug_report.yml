@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in the plugin does not work as expected.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Never post connection keys, launch links, tokens, passwords or personal data, also not in
+        screenshots or logs. Report security problems privately (see SECURITY.md), not here.
+  - type: input
+    id: moodle
+    attributes:
+      label: Moodle version
+      description: Site administration > Notifications shows it at the bottom.
+      placeholder: "5.1.2 (Build: 20260126)"
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin version
+      description: Site administration > Plugins > Plugins overview, local_collowcreator.
+      placeholder: "0.6.0 (2026120301)"
+    validations:
+      required: true
+  - type: input
+    id: php
+    attributes:
+      label: PHP version
+      placeholder: "8.3"
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - PostgreSQL
+        - MySQL
+        - MariaDB
+        - Other
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      placeholder: Boost
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Include any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Log in as a teacher.
+        2. Open My courses.
+        3. ...
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed connection keys, launch links, tokens, passwords and personal data from this report.
+          required: true

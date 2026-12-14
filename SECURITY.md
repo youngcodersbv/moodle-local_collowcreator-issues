@@ -1,7 +1,6 @@
 # Security policy
 
-Report security problems in Collow Creator for Moodle (`local_collowcreator`) privately, never in a public
-issue:
+Report security problems in Collow Creator (`local_collowcreator`) privately, never in a public issue:
 
 - use **Report a vulnerability** on the Security tab of this repository, or
 - e-mail support@collow.ai with "Security" in the subject.
